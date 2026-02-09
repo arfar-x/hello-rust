@@ -1,0 +1,17 @@
+[source.crates-io]
+replace-with = "tuna"
+
+[source.tuna]
+registry = "sparse+https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/"
+
+#[source.crates-io]
+#replace-with = "ustc"
+
+#[source.ustc]
+#registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index/"
+
+#[source.crates-io]
+#replace-with = "aliyun"
+
+#[source.aliyun]
+#registry = "sparse+https://mirrors.aliyun.com/crates.io-index/"
