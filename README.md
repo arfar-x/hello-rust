@@ -15,10 +15,6 @@ A simple Rust-based terminal animation engine that renders bouncing objects with
 cargo run
 ```
 
-The program displays a box with two animated objects:
-- A `━` character moving at velocity (3, 3)
-- An `O` character moving at velocity (1, 1)
-
 Both objects bounce off the walls and continue animating indefinitely.
 
 ## Project Structure
